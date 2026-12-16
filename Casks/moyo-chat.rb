@@ -1,14 +1,14 @@
 cask "moyo-chat" do
-  version "0.20.4"
-  sha256 "d58f86a111438d057f2ddd08cb5cee3379483615aaf3c7bde0870bda2b9c9291"
+  version "0.100.0"
+  sha256 "0904f020b09ab148677bd82ae2638ea3f883b9c02096ec17df17ee3f04dcaa17"
 
-  url "https://moyo.tolki.dev/Moyo-Chat-#{version}-macos-aarch64.dmg"
+  url "https://moyo.cloud/Moyo-Chat-#{version}-macos-aarch64.dmg"
   name "Moyo Chat"
   desc "Fast, end-to-end encrypted chat app that keeps working when its servers are down"
-  homepage "https://moyo.tolki.dev/"
+  homepage "https://moyo.cloud/"
 
   livecheck do
-    url "https://moyo.tolki.dev/latest.json"
+    url "https://moyo.cloud/latest.json"
     strategy :json do |json|
       json["version"]
     end
