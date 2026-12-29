@@ -1,6 +1,6 @@
 cask "moyo-chat" do
-  version "0.111.2"
-  sha256 "539c054c750e8ef44ef109a9a3124290baf72087d6fc403c24f553b21664e458"
+  version "0.112.2"
+  sha256 "9fae234a5453a38ea5106f9a1b1f381d7e303bae5e13c4bcb0ff62120665a6cb"
 
   url "https://moyo.cloud/Moyo-Chat-#{version}-macos-aarch64.dmg"
   name "Moyo Chat"
